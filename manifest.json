@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Quick QR Code Generator",
+  "version": "1.0",
+  "description": "Instantly generates a QR code for the URL of the tab you are currently viewing.",
+  "author": "Lavkush",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
